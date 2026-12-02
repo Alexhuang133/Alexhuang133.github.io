@@ -12,6 +12,7 @@ export const labels = {
     capabilityOne:'AI 应用',capabilityOneBody:'大模型 API、流式交互、数据与模型集成。',capabilityTwo:'移动与桌面',capabilityThree:'系统与交付',capabilityThreeBody:'网络与云、企业项目规划、系统集成与交付。',
     experienceTitle:'一路走来的经历。',experienceDescription:'从运营商网络，到企业数字化，再到自己动手做产品。',
     contactLabel:'聊聊你的想法',contactTitle:'下一件作品，<br>或许我们一起做。',contactDescription:'欢迎交流 AI 应用、移动端、桌面软件及系统开发需求。',emailMe:'发邮件给我',footerNote:'用心做软件，也持续学习。',backTop:'回到顶部',
+    contactDialogTitle:'联系我',contactDialogDescription:'复制邮箱后，就可以在你常用的邮箱中写信。',contactEmailLabel:'收件邮箱',copyEmail:'复制邮箱',mailCopied:'邮箱已复制，粘贴到收件人即可。',mailSelected:'邮箱已选中，请手动复制。',webmailHint:'或打开网页版邮箱',qqWebmail:'打开 QQ 邮箱',gmailWebmail:'打开 Gmail',localMail:'使用本机邮件应用',closeContact:'关闭联系窗口',
     projectDetails:'了解项目',storeLink:'在 Google Play 查看',research:'研究原型',published:'已上架',project:'开发项目',role:'我的工作',close:'关闭项目详情',skills:'技术与方向',resumeTitle:'工作简历',print:'打印 / 保存为 PDF',home:'返回作品集',educationLabel:'教育经历',selectedWork:'个人项目',contact:'联系',professional:'软件开发 · AI 应用 · 企业系统',resultCount:'个项目'
   },
   en: {
@@ -27,6 +28,7 @@ export const labels = {
     capabilityOne:'AI applications',capabilityOneBody:'LLM APIs, streaming interfaces, and data/model integration.',capabilityTwo:'Mobile & desktop',capabilityThree:'Systems & delivery',capabilityThreeBody:'Networks, cloud solutions, project planning and systems integration.',
     experienceTitle:'The experience behind the work.',experienceDescription:'A path through telecommunications, enterprise digitalization and independent development.',
     contactLabel:'Have something in mind?',contactTitle:'Let’s build<br>something useful.',contactDescription:'Open to conversations about AI applications, mobile, desktop and systems development.',emailMe:'Send me an email',footerNote:'Building thoughtfully. Always learning.',backTop:'Back to top',
+    contactDialogTitle:'Get in touch',contactDialogDescription:'Copy my email address, then write to me using your preferred email service.',contactEmailLabel:'Email address',copyEmail:'Copy email',mailCopied:'Email copied. Paste it into the recipient field.',mailSelected:'Email selected. Please copy it manually.',webmailHint:'Or open your webmail',qqWebmail:'Open QQ Mail',gmailWebmail:'Open Gmail',localMail:'Use your email app',closeContact:'Close contact dialog',
     projectDetails:'Project details',storeLink:'View on Google Play',research:'Research prototype',published:'Published app',project:'Development project',role:'My contribution',close:'Close project details',skills:'Technologies & focus',resumeTitle:'Résumé',print:'Print / Save as PDF',home:'Back to portfolio',educationLabel:'Education',selectedWork:'Independent projects',contact:'Contact',professional:'Software development · AI applications · Enterprise systems',resultCount:'projects'
   }
 };

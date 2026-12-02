@@ -1,4 +1,4 @@
-import {labels,projects,experience,education} from './content.js';
+import {labels,projects,experience,education} from './content.js?v=20261202-contact';
 
 let language='zh';
 try { language=localStorage.getItem('peng-language')==='en'?'en':'zh'; } catch {}
@@ -6,6 +6,10 @@ const requested=new URLSearchParams(location.search).get('lang');
 if (requested==='en'||requested==='zh') language=requested;
 let filter='all';
 const dialog=document.querySelector('#project-dialog');
+const contactDialog=document.querySelector('#contact-dialog');
+const contactTrigger=document.querySelector('#email-contact');
+const contactEmail=document.querySelector('#contact-email');
+const contactFeedback=document.querySelector('#contact-feedback');
 let focusedProject=null;
 
 function visual(project) {
@@ -43,6 +47,8 @@ function setLanguage(value) {
  toggle.textContent=language==='zh'?'EN':'中文';
  toggle.setAttribute('aria-label',language==='zh'?'Switch to English':'切换为中文');
  document.querySelector('#dialog-close').setAttribute('aria-label',labels[language].close);
+ document.querySelector('#contact-dialog-close').setAttribute('aria-label',labels[language].closeContact);
+ contactFeedback.textContent='';
  document.querySelectorAll('.resume-link').forEach(a=>{a.href=`resume.html?lang=${language}`;});
  document.querySelector('.filters').setAttribute('aria-label',language==='zh'?'按项目类别筛选':'Filter projects by category');
  try { localStorage.setItem('peng-language',language); } catch {}
@@ -72,6 +78,33 @@ dialog.addEventListener('click',event=>{
  if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}
 });
 dialog.addEventListener('close',()=>{document.body.classList.remove('dialog-open');focusedProject?.focus();});
+
+contactTrigger.addEventListener('click',()=>{
+ contactFeedback.textContent='';
+ contactDialog.showModal();
+ document.body.classList.add('dialog-open');
+ document.querySelector('#copy-email').focus();
+});
+document.querySelector('#copy-email').addEventListener('click',async()=>{
+ try{
+  if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');
+  await navigator.clipboard.writeText(contactEmail.value);
+  contactFeedback.textContent=labels[language].mailCopied;
+ }catch{
+  contactEmail.focus();
+  contactEmail.select();
+  contactEmail.setSelectionRange(0,contactEmail.value.length);
+  contactFeedback.textContent=labels[language].mailSelected;
+ }
+});
+document.querySelector('#contact-dialog-close').addEventListener('click',()=>contactDialog.close());
+contactDialog.addEventListener('click',event=>{
+ if(event.target===contactDialog){const r=contactDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)contactDialog.close();}
+});
+contactDialog.addEventListener('close',()=>{
+ if(!dialog.open)document.body.classList.remove('dialog-open');
+ contactTrigger.focus();
+});
 
 document.querySelector('#year').textContent=String(new Date().getFullYear());
 setLanguage(language);
