@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="黄鹏的个人作品集：AI 应用、鸿蒙原生应用、桌面软件与系统开发。Peng Huang — software developer working across AI, mobile and desktop.">
+  <title>黄鹏 Peng Huang · 软件开发者</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231b55e2'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='29' font-weight='700' fill='white'%3EHP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=20261202-contact">
+  <script type="module" src="app.js?v=20261202-contact"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到主要内容</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="identity" href="#top" aria-label="Peng Huang home"><span class="monogram">hp<span>.</span></span><span>Peng Huang</span></a>
+      <div class="nav-links"><a href="#work" data-i18n="navWork">作品</a><a href="#about" data-i18n="navAbout">关于</a><a href="#experience" data-i18n="navExperience">经历</a></div>
+      <div class="nav-actions"><button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to English">EN</button><a class="nav-contact" href="#contact" data-i18n="navContact">联系我</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">PENG HUANG <span>/</span> 黄鹏</p>
+        <h1 data-i18n="heroTitle">把想法，做成<br><span>可用的软件。</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">我做 AI 应用、原生移动端和桌面软件，<br>也关心它们背后的系统如何可靠运行。</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work" data-i18n="seeWork">看看我的作品</a><a class="button button-secondary resume-link" href="resume.html" data-i18n="viewResume">查看简历</a></div>
+      </div>
+      <figure class="hero-art"><img src="assets/hero.webp" alt="" width="1536" height="1024" fetchpriority="high"><figcaption data-i18n="heroCaption">应用、交互与系统，在这里连接。</figcaption></figure>
+    </section>
+    <div class="background-strip shell reveal"><p data-i18n="backgroundTitle">企业技术背景，个人产品实践。</p><div><span data-i18n="backgroundOne">网络与云计算</span><span data-i18n="backgroundTwo">产品设计与开发</span><span data-i18n="backgroundThree">从方案到交付</span></div></div>
+    <section class="work-section shell section-space" id="work">
+      <div class="section-heading reveal"><h2 data-i18n="workTitle">一些做过的作品。</h2><p data-i18n="workDescription">从已上架的移动应用，到探索人与计算机交互的研究原型。</p></div>
+      <div class="filters reveal" role="group" aria-label="Project categories"><button class="filter active" data-filter="all" aria-pressed="true" data-i18n="filterAll">全部作品</button><button class="filter" data-filter="ai" aria-pressed="false" data-i18n="filterAI">AI 与研究</button><button class="filter" data-filter="mobile" aria-pressed="false" data-i18n="filterMobile">移动应用</button><button class="filter" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">桌面与系统</button></div>
+      <div class="projects-grid" id="projects"></div>
+      <p class="result-count sr-only" id="project-count" aria-live="polite"></p>
+    </section>
+    <section class="about-section section-space" id="about"><div class="shell about-layout">
+      <div class="about-statement reveal"><span class="section-label" data-i18n="aboutLabel">关于我</span><h2 data-i18n="aboutTitle">理解系统，<br>也把细节做好。</h2><a class="text-link resume-link" href="resume.html" data-i18n="fullResume">完整工作简历</a></div>
+      <div class="about-body reveal"><p class="about-lead" data-i18n="aboutLead">你好，我是黄鹏，一名有企业技术与项目交付背景的软件开发者。</p><p data-i18n="aboutBody">从中国移动的网络建设与维护，到中兴的数通产品、南瑞的云计算方案，再到企业数字化项目，我一直在技术与业务需求之间工作。个人开发让我可以把这些经验用到具体产品里：写代码、连接服务，完成发布，再打磨使用体验。</p><div class="capabilities"><div><span>01</span><h3 data-i18n="capabilityOne">AI 应用</h3><p data-i18n="capabilityOneBody">大模型 API、流式交互、数据与模型集成。</p></div><div><span>02</span><h3 data-i18n="capabilityTwo">移动与桌面</h3><p>ArkTS · ArkUI · Capacitor · React Native · Electron</p></div><div><span>03</span><h3 data-i18n="capabilityThree">系统与交付</h3><p data-i18n="capabilityThreeBody">网络与云、企业项目规划、系统集成与交付。</p></div></div></div>
+    </div></section>
+    <section class="experience-section shell section-space" id="experience"><div class="section-heading reveal"><h2 data-i18n="experienceTitle">一路走来的经历。</h2><p data-i18n="experienceDescription">从运营商网络，到企业数字化，再到自己动手做产品。</p></div><div class="timeline" id="timeline"></div><div class="education reveal" id="education"></div></section>
+    <section class="contact-section shell" id="contact"><div class="contact-panel reveal"><div><p class="section-label" data-i18n="contactLabel">聊聊你的想法</p><h2 data-i18n="contactTitle">下一件作品，<br>或许我们一起做。</h2><p data-i18n="contactDescription">欢迎交流 AI 应用、移动端、桌面软件及系统开发需求。</p></div><div class="contact-actions"><button class="button button-primary" id="email-contact" type="button" aria-haspopup="dialog" aria-controls="contact-dialog" data-i18n="emailMe">发邮件给我</button><a class="button button-secondary" href="https://github.com/Alexhuang133" target="_blank" rel="noopener noreferrer">GitHub / Alexhuang133</a><span class="email-address">512896706@qq.com</span></div></div></section>
+  </main>
+  <footer class="footer shell"><span>© <span id="year"></span> Peng Huang</span><span data-i18n="footerNote">用心做软件，也持续学习。</span><a href="#top" data-i18n="backTop">回到顶部</a></footer>
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">×</button><div id="dialog-content"></div></dialog>
+  <dialog id="contact-dialog" class="project-dialog contact-dialog" aria-labelledby="contact-dialog-title" aria-describedby="contact-dialog-description">
+    <button class="dialog-close" id="contact-dialog-close" type="button" aria-label="关闭联系窗口">×</button>
+    <div class="contact-dialog-body">
+      <h2 id="contact-dialog-title" data-i18n="contactDialogTitle">联系我</h2>
+      <p id="contact-dialog-description" data-i18n="contactDialogDescription">复制邮箱后，就可以在你常用的邮箱中写信。</p>
+      <label class="contact-email-label" for="contact-email" data-i18n="contactEmailLabel">收件邮箱</label>
+      <div class="contact-email-row"><input id="contact-email" type="text" inputmode="email" value="512896706@qq.com" readonly spellcheck="false"><button class="button button-primary" id="copy-email" type="button" data-i18n="copyEmail">复制邮箱</button></div>
+      <p class="contact-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+      <p class="webmail-label" data-i18n="webmailHint">或打开网页版邮箱</p>
+      <div class="webmail-links"><a class="button button-secondary" id="qq-webmail" href="https://mail.qq.com/" target="_blank" rel="noopener noreferrer" data-i18n="qqWebmail">打开 QQ 邮箱</a><a class="button button-secondary" id="gmail-webmail" href="https://mail.google.com/mail/" target="_blank" rel="noopener noreferrer" data-i18n="gmailWebmail">打开 Gmail</a></div>
+      <a class="local-mail-link" href="mailto:512896706@qq.com" data-i18n="localMail">使用本机邮件应用</a>
+    </div>
+  </dialog>
+  <noscript><p class="shell">请启用 JavaScript 查看完整项目列表及中英切换。You can also read the <a href="resume.html">resume</a> or visit <a href="https://github.com/Alexhuang133">GitHub</a>.</p></noscript>
+</body>
+</html>
